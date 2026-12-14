@@ -138,7 +138,7 @@ Follow these steps in order to configure and deploy the application.
 ### Step 1: Clone and Install
 
 ```powershell
-git clone https://github.com/<owner>/Fabric-OpenMirroring-for-Files.git
+git clone https://github.com/nikunj11itdhm/Fabric-OpenMirroring-for-Files-Rayfin.git
 Set-Location Fabric-OpenMirroring-for-Files
 npm ci
 ```
