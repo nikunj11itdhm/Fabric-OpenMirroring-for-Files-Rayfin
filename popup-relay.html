@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect Microsoft account</title>
+    <style>
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        color: #17211d;
+        background: #f4f5f1;
+        font: 500 14px system-ui, sans-serif;
+      }
+      main {
+        max-width: 320px;
+        padding: 32px;
+        text-align: center;
+      }
+      button {
+        margin-top: 16px;
+        border: 0;
+        border-radius: 10px;
+        padding: 12px 18px;
+        color: white;
+        background: #087f6a;
+        font: inherit;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      button:disabled {
+        cursor: wait;
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Connect OneLake</h1>
+      <p>Continue to Microsoft sign-in using your Fabric account.</p>
+      <button id="continue" type="button">Continue with Microsoft</button>
+      <p id="status" role="status"></p>
+    </main>
+    <script type="module" src="/src/popup-relay.ts"></script>
+  </body>
+</html>
